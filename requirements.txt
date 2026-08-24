@@ -1,0 +1,3 @@
+# 本项目零第三方依赖，仅使用 Python 标准库 (urllib / sqlite3 / csv / json)。
+# 如需更稳健的会话管理（cookie 池、连接复用），可改为安装并使用 requests：
+#   pip install requests

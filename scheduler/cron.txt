@@ -1,0 +1,25 @@
+# 番茄小说榜单采集 · 本机定时调度
+
+官网榜单每天 15:00 前更新（截至前一日数据），故每日 15:30 抓取。
+
+## 方式一：Windows 任务计划程序（推荐，脱离 WorkBuddy 也能跑）
+1. 双击运行 `scheduler/install_task.bat`（以目标用户身份，无需管理员）。
+   - 它等价于：`schtasks /create /tn "FanqieRankDaily" /tr "<ROOT>\scheduler\run_daily.bat" /sc daily /st 15:30 /f`
+2. 校验：`schtasks /query /tn "FanqieRankDaily"`
+3. `run_daily.bat` 会依次执行 `pipeline.py`（全量采集）+ `report.py`（刷新看板），日志写入 `logs/daily.log`。
+   注：当前 WorkBuddy 沙箱的 Bash 禁用了 schtasks，故请在本机真实 Windows 上运行 install_task.bat。
+
+## 方式二：WorkBuddy 自动化（在本环境内，无需本机计划任务）
+- 已注册循环任务「番茄小说榜单每日采集+看板刷新」，rrule `FREQ=DAILY;BYHOUR=15;BYMINUTE=30`，状态 ACTIVE。
+- 到点后由 WorkBuddy 代理自动执行 prompt（pipeline + report），并将输出追加到 `logs/daily.log`。
+- 管理入口：左侧「自动化 / 定时任务」可查看、暂停或删除。
+
+## Linux / macOS cron
+# 编辑 crontab: crontab -e
+30 15 * * * cd /path/to/0812_fanqienovel_caiji && python src/pipeline.py >> data/snapshots/cron.log 2>&1
+
+## 说明
+- 项目零第三方依赖，使用 Python 3.10+ 标准库即可。
+- 解释器固定为隔离 venv：`C:\Users\EDY\.workbuddy\binaries\python\envs\fanqie\Scripts\python.exe`（已装 fonttools/brotli/pillow 备用）。
+- 数据按 (日期, 频道, 榜单类型, 分类, book_id) 幂等写入，重复运行安全。
+- 如需代理/多账号应对限流，在 src/http_client.py 的 fetch_html 中增加代理与 Cookie 池。

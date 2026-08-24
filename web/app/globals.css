@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+html,
+body {
+  background: #0d1117;
+  color: #cdd9e5;
+  font-family: ui-sans-serif, system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* 全局链接默认色：统一主强调紫（频道青仅作频道标识色，不作链接色）。
+   不全局加下划线/hover 效果——卡片式 <a> 容器（如黑马书卡）会被波及；
+   文字链接的下划线由各处 class 自行控制。 */
+a {
+  color: #a78bfa;
+}
+
+/* 文本选中态 */
+::selection {
+  background: rgba(167, 139, 250, 0.35);
+  color: #e6edf3;
+}
+
+/* 暗色细滚动条（全站统一） */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #30363d #0d1117;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 4px;
+}
+*::-webkit-scrollbar-track {
+  background: #0d1117;
+}

@@ -1,0 +1,670 @@
+{
+  "targets": [
+    {
+      "name": "女频·阅读榜·古风世情",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 1139,
+      "cat_name": "古风世情"
+    },
+    {
+      "name": "女频·阅读榜·科幻末世",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 8,
+      "cat_name": "科幻末世"
+    },
+    {
+      "name": "女频·阅读榜·游戏体育",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 746,
+      "cat_name": "游戏体育"
+    },
+    {
+      "name": "女频·阅读榜·女频衍生",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 1015,
+      "cat_name": "女频衍生"
+    },
+    {
+      "name": "女频·阅读榜·玄幻言情",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 248,
+      "cat_name": "玄幻言情"
+    },
+    {
+      "name": "女频·阅读榜·种田",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 23,
+      "cat_name": "种田"
+    },
+    {
+      "name": "女频·阅读榜·年代",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 79,
+      "cat_name": "年代"
+    },
+    {
+      "name": "女频·阅读榜·现言脑洞",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 267,
+      "cat_name": "现言脑洞"
+    },
+    {
+      "name": "女频·阅读榜·宫斗宅斗",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 246,
+      "cat_name": "宫斗宅斗"
+    },
+    {
+      "name": "女频·阅读榜·悬疑脑洞",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 539,
+      "cat_name": "悬疑脑洞"
+    },
+    {
+      "name": "女频·阅读榜·古言脑洞",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 253,
+      "cat_name": "古言脑洞"
+    },
+    {
+      "name": "女频·阅读榜·快穿",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 24,
+      "cat_name": "快穿"
+    },
+    {
+      "name": "女频·阅读榜·青春甜宠",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 749,
+      "cat_name": "青春甜宠"
+    },
+    {
+      "name": "女频·阅读榜·星光璀璨",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 745,
+      "cat_name": "星光璀璨"
+    },
+    {
+      "name": "女频·阅读榜·女频悬疑",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 747,
+      "cat_name": "女频悬疑"
+    },
+    {
+      "name": "女频·阅读榜·职场婚恋",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 750,
+      "cat_name": "职场婚恋"
+    },
+    {
+      "name": "女频·阅读榜·豪门总裁",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 748,
+      "cat_name": "豪门总裁"
+    },
+    {
+      "name": "女频·阅读榜·民国言情",
+      "gender": 0,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "女频",
+      "cat_id": 1017,
+      "cat_name": "民国言情"
+    },
+    {
+      "name": "女频·新书榜·古风世情",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 1139,
+      "cat_name": "古风世情"
+    },
+    {
+      "name": "女频·新书榜·科幻末世",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 8,
+      "cat_name": "科幻末世"
+    },
+    {
+      "name": "女频·新书榜·游戏体育",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 746,
+      "cat_name": "游戏体育"
+    },
+    {
+      "name": "女频·新书榜·女频衍生",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 1015,
+      "cat_name": "女频衍生"
+    },
+    {
+      "name": "女频·新书榜·玄幻言情",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 248,
+      "cat_name": "玄幻言情"
+    },
+    {
+      "name": "女频·新书榜·种田",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 23,
+      "cat_name": "种田"
+    },
+    {
+      "name": "女频·新书榜·年代",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 79,
+      "cat_name": "年代"
+    },
+    {
+      "name": "女频·新书榜·现言脑洞",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 267,
+      "cat_name": "现言脑洞"
+    },
+    {
+      "name": "女频·新书榜·宫斗宅斗",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 246,
+      "cat_name": "宫斗宅斗"
+    },
+    {
+      "name": "女频·新书榜·悬疑脑洞",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 539,
+      "cat_name": "悬疑脑洞"
+    },
+    {
+      "name": "女频·新书榜·古言脑洞",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 253,
+      "cat_name": "古言脑洞"
+    },
+    {
+      "name": "女频·新书榜·快穿",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 24,
+      "cat_name": "快穿"
+    },
+    {
+      "name": "女频·新书榜·青春甜宠",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 749,
+      "cat_name": "青春甜宠"
+    },
+    {
+      "name": "女频·新书榜·星光璀璨",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 745,
+      "cat_name": "星光璀璨"
+    },
+    {
+      "name": "女频·新书榜·女频悬疑",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 747,
+      "cat_name": "女频悬疑"
+    },
+    {
+      "name": "女频·新书榜·职场婚恋",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 750,
+      "cat_name": "职场婚恋"
+    },
+    {
+      "name": "女频·新书榜·豪门总裁",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 748,
+      "cat_name": "豪门总裁"
+    },
+    {
+      "name": "女频·新书榜·民国言情",
+      "gender": 0,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "女频",
+      "cat_id": 1017,
+      "cat_name": "民国言情"
+    },
+    {
+      "name": "男频·阅读榜·西方奇幻",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 1141,
+      "cat_name": "西方奇幻"
+    },
+    {
+      "name": "男频·阅读榜·东方仙侠",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 1140,
+      "cat_name": "东方仙侠"
+    },
+    {
+      "name": "男频·阅读榜·科幻末世",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 8,
+      "cat_name": "科幻末世"
+    },
+    {
+      "name": "男频·阅读榜·都市日常",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 261,
+      "cat_name": "都市日常"
+    },
+    {
+      "name": "男频·阅读榜·都市修真",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 124,
+      "cat_name": "都市修真"
+    },
+    {
+      "name": "男频·阅读榜·都市高武",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 1014,
+      "cat_name": "都市高武"
+    },
+    {
+      "name": "男频·阅读榜·历史古代",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 273,
+      "cat_name": "历史古代"
+    },
+    {
+      "name": "男频·阅读榜·战神赘婿",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 27,
+      "cat_name": "战神赘婿"
+    },
+    {
+      "name": "男频·阅读榜·都市种田",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 263,
+      "cat_name": "都市种田"
+    },
+    {
+      "name": "男频·阅读榜·传统玄幻",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 258,
+      "cat_name": "传统玄幻"
+    },
+    {
+      "name": "男频·阅读榜·历史脑洞",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 272,
+      "cat_name": "历史脑洞"
+    },
+    {
+      "name": "男频·阅读榜·悬疑脑洞",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 539,
+      "cat_name": "悬疑脑洞"
+    },
+    {
+      "name": "男频·阅读榜·都市脑洞",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 262,
+      "cat_name": "都市脑洞"
+    },
+    {
+      "name": "男频·阅读榜·玄幻脑洞",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 257,
+      "cat_name": "玄幻脑洞"
+    },
+    {
+      "name": "男频·阅读榜·悬疑灵异",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 751,
+      "cat_name": "悬疑灵异"
+    },
+    {
+      "name": "男频·阅读榜·抗战谍战",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 504,
+      "cat_name": "抗战谍战"
+    },
+    {
+      "name": "男频·阅读榜·游戏体育",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 746,
+      "cat_name": "游戏体育"
+    },
+    {
+      "name": "男频·阅读榜·动漫衍生",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 718,
+      "cat_name": "动漫衍生"
+    },
+    {
+      "name": "男频·阅读榜·男频衍生",
+      "gender": 1,
+      "rank_mold": 2,
+      "rank_type_name": "阅读榜",
+      "channel_name": "男频",
+      "cat_id": 1016,
+      "cat_name": "男频衍生"
+    },
+    {
+      "name": "男频·新书榜·西方奇幻",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 1141,
+      "cat_name": "西方奇幻"
+    },
+    {
+      "name": "男频·新书榜·东方仙侠",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 1140,
+      "cat_name": "东方仙侠"
+    },
+    {
+      "name": "男频·新书榜·科幻末世",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 8,
+      "cat_name": "科幻末世"
+    },
+    {
+      "name": "男频·新书榜·都市日常",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 261,
+      "cat_name": "都市日常"
+    },
+    {
+      "name": "男频·新书榜·都市修真",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 124,
+      "cat_name": "都市修真"
+    },
+    {
+      "name": "男频·新书榜·都市高武",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 1014,
+      "cat_name": "都市高武"
+    },
+    {
+      "name": "男频·新书榜·历史古代",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 273,
+      "cat_name": "历史古代"
+    },
+    {
+      "name": "男频·新书榜·战神赘婿",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 27,
+      "cat_name": "战神赘婿"
+    },
+    {
+      "name": "男频·新书榜·都市种田",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 263,
+      "cat_name": "都市种田"
+    },
+    {
+      "name": "男频·新书榜·传统玄幻",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 258,
+      "cat_name": "传统玄幻"
+    },
+    {
+      "name": "男频·新书榜·历史脑洞",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 272,
+      "cat_name": "历史脑洞"
+    },
+    {
+      "name": "男频·新书榜·悬疑脑洞",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 539,
+      "cat_name": "悬疑脑洞"
+    },
+    {
+      "name": "男频·新书榜·都市脑洞",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 262,
+      "cat_name": "都市脑洞"
+    },
+    {
+      "name": "男频·新书榜·玄幻脑洞",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 257,
+      "cat_name": "玄幻脑洞"
+    },
+    {
+      "name": "男频·新书榜·悬疑灵异",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 751,
+      "cat_name": "悬疑灵异"
+    },
+    {
+      "name": "男频·新书榜·抗战谍战",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 504,
+      "cat_name": "抗战谍战"
+    },
+    {
+      "name": "男频·新书榜·游戏体育",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 746,
+      "cat_name": "游戏体育"
+    },
+    {
+      "name": "男频·新书榜·动漫衍生",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 718,
+      "cat_name": "动漫衍生"
+    },
+    {
+      "name": "男频·新书榜·男频衍生",
+      "gender": 1,
+      "rank_mold": 1,
+      "rank_type_name": "新书榜",
+      "channel_name": "男频",
+      "cat_id": 1016,
+      "cat_name": "男频衍生"
+    }
+  ]
+}

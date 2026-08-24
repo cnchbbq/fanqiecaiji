@@ -1,0 +1,31 @@
+# 将本地采集结果同步到 Turso（网站只读 Turso）
+# 触发：推送到 main 分支（Vercel 也会因此自动重新部署 web/）
+# 需要在仓库 Settings → Secrets 配置：
+#   TURSO_URL          libsql://xxx.turso.io
+#   TURSO_AUTH_TOKEN    Turso 访问令牌
+name: Sync data to Turso
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fanqie_rank.db"
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install libsql-client
+      - name: Sync rank_daily -> Turso
+        env:
+          TURSO_URL: ${{ secrets.TURSO_URL }}
+          TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
+        run: python scripts/sync_to_turso.py
