@@ -1,0 +1,31 @@
+
+
+h1.bqbt2 {</p><p>font-size:1.38em;</p><p>margin:2em 0 0em 0;</p><p>letter-spacing:1px;</p><p>text-align:center;</p><p>}</p><p>p.yingwen2{</p><p>line-height: 1;</p><p>margin:0px 0 23px 0 !important;</p><p>color:#787878;</p><p>font-size:.6em;</p><p>font-weight:bold;</p><p>letter-spacing:6px;</p><p>text-align:center;</p><p>padding-left:3px;</p><p>}</p><p>p.information{</p><p>line-height:1.84;</p><p>margin:0;</p><p>letter-spacing:.5px;</p><p>font-size:1em;</p><p>}
+
+
+
+
+  
+
+COPYRIGHT
+
+
+书名：《雷雨》名师导读（写给孩子的名著导读课）
+
+
+作者：李锦超 著；汪龙麟；管然荣 主编
+
+
+出版社：华文出版社
+
+
+出版时间：2022年2月
+
+
+ISBN：9787507555370
+
+
+字数：0千字
+
+
+版权所有·侵权必究
